@@ -1,0 +1,4 @@
+Read <local>/AGENTS.md first, then the repository's own AGENTS.md if present.
+Read-only review of the branch checked out in <checkout> against 0dcb0e6: run `git -C <checkout> diff 0dcb0e6...HEAD` and `git -C <checkout> log 0dcb0e6..HEAD`.
+The change fixes zoneinfo_parse() in lmkd.cpp: the node-stats peek no longer uses strtok_r() followed by a rewind. Check bionic strtok_r semantics (save_ptr can be NULL at end of string), blank-line handling, kernels with and without the "  per-node stats" section, and the comment wording.
+Report: first line "VERDICT: approve | changes-requested". Then numbered findings, each with file:line, the defect, a concrete failure scenario, and severity (blocking / nit). Refute nothing you have not checked against the source. At most 800 words.
