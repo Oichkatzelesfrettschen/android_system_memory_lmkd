@@ -1,0 +1,3 @@
+VERDICT: approve
+
+1. Findings: zero. `lmkd.cpp:1873-1887` safely handles bionic’s null end-state, skips blank newline delimiters, preserves legacy zone fields, and consumes only the modern node-stats marker. Linux 3.4 and newer kernel sources confirm both layouts. The comment accurately describes `strtok_r()`’s destructive delimiter replacement. `git diff --check` passes. The Gitiles lookup failed at DNS; local pinned bionic and kernel sources supplied the checks.
